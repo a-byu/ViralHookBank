@@ -1,4 +1,4 @@
-#ViralHookBank
+# ViralHookBank
 
 Aplikasi desktop Java Swing + JBDC + MySQL untuk mengelola ide hook konten
 
