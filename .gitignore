@@ -1,0 +1,12 @@
+build/
+dist/
+nbproject/private/
+target/
+*.class
+*.jar
+!lib/*.jar
+.DS_Store
+Thumbs.db
+*.log
+*.sql.bak
+config.local.properties
