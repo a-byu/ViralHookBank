@@ -15,9 +15,9 @@ ViralHookBank/
 ├── nbproject/
 ├── lib/
 └── src/
-    ├── dao/        # Akses MySQL/JDBC (IdeKontenDAO, JadwalBucket)
-    ├── model/      # Model data & enum (IdeKonten, Platform, StatusProduksi)
-    └── ui/         # Antarmuka (MainFrame, ShootNowDialog, StudioTheme)
+    ├── dao/
+    ├── model/
+    └── ui/
 
 ## Prasyarat & Setup Lokal
 1. Lingkungan: JDK, Apache NetBeans (Ant), dan MySQL Server.
